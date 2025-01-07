@@ -1,0 +1,24 @@
+𝐒𝐩𝐢𝐤𝐞
+
+𝐖𝐡𝐚𝐭 𝐢𝐬 𝐚 𝐒𝐩𝐢𝐤𝐞?
+
+A Spike is a time-boxed research activity that helps teams gain the knowledge they need to move forward with confidence. 🧩
+
+Here are some key aspects of using Spikes effectively:
+
+𝐖𝐡𝐞𝐧 𝐭𝐨 𝐔𝐬𝐞 𝐚 𝐒𝐩𝐢𝐤𝐞?
+Use when there's uncertainty or a lack of knowledge that blocks the team's progress.
+
+𝐇𝐨𝐰 𝐭𝐨 𝐌𝐚𝐤𝐞 𝐈𝐭 𝐓𝐢𝐦𝐞-𝐁𝐨𝐱𝐞𝐝?
+Ensure that the time spent on a Spike is limited and planned within the sprint to maintain focus.
+
+𝐇𝐨𝐰 𝐭𝐨 𝐀𝐯𝐨𝐢𝐝 𝐎𝐯𝐞𝐫𝐮𝐬𝐞 𝐨𝐟 𝐒𝐩𝐢𝐤𝐞𝐬?
+Limit the number of spikes to avoid turning them into a regular activity that could impact the sprint's delivery.
+
+𝐃𝐨 𝐖𝐞 𝐍𝐞𝐞𝐝 𝐭𝐨 𝐊𝐞𝐞𝐩 𝐒𝐩𝐢𝐤𝐞𝐬 𝐢𝐧 𝐭𝐡𝐞 𝐁𝐚𝐜𝐤𝐥𝐨𝐠?
+Yes, document spikes in the backlog for transparency and to track knowledge acquisition efforts.
+
+𝐄𝐱𝐚𝐦𝐩𝐥𝐞𝐬 𝐨𝐟 𝐒𝐩𝐢𝐤𝐞𝐬:
+Examples could include technical feasibility studies, research, or exploring solutions to complex problems.
+
+Using Spikes strategically in your Scrum process helps in minimizing risks and uncertainties, ensuring smooth and effective sprint progress! 
