@@ -9,3 +9,7 @@ Lean Portfolio Management (LPM)
 ## Portfolio Sync
 
 ## Participatory Budgeting
+
+# The LPM Adoption Roadmap
+
+![](https://api.appinium.com/player/scorm12/content/6da8c575-49b9-4eeb-b438-996d196800db/00Dd0000000fJSpEAM/351b4fa1-8150-ba96-76a1-c9a45c6882dc/ae5309ac-a667-42e9-8ef5-69fd565deabf/scormcontent/assets/LPM-adoption-roadmap_cropped.svg)
